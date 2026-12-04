@@ -30,33 +30,33 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BideaseMobileSDK",
-            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.4/BideaseMobileSDK.xcframework.zip",
-            checksum: "16bdd486cf17cc0cf04240b7c1a48f60e6b30113ff9219ebc4ffd700def07aed"
+            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.5/BideaseMobileSDK.xcframework.zip",
+            checksum: "e9416d60532831d9825a58f60ba11b63a16680ba88369399589e4e51520a57ae"
         ),
         .binaryTarget(
             name: "BideaseCore",
-            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.4/BideaseCore.xcframework.zip",
-            checksum: "c450625eafa1da54018a2c9bd60337ad3b8b9e618535c8f285ba550319dda488"
+            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.5/BideaseCore.xcframework.zip",
+            checksum: "633b87b34ee24c03f5966c665bbe59e9b20279e02cef63b67ecfa0399da47a4d"
         ),
         .binaryTarget(
             name: "BideaseAdapterAdmob",
-            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.4/BideaseAdapterAdmob.xcframework.zip",
-            checksum: "53299cd309936873a74930ca153c528c383c5fd4c2b3ebb139c6910524f90630"
+            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.5/BideaseAdapterAdmob.xcframework.zip",
+            checksum: "86d875abb0edece39d46da2e6482463cf1d856ed86b9d45c89f1d1945857b047"
         ),
         .binaryTarget(
             name: "BideaseAdapterGAM",
-            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.4/BideaseAdapterGAM.xcframework.zip",
-            checksum: "50ede8651874b801684c7da0e136fe665746a2948f526ac043fbfcd85e4394a9"
+            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.5/BideaseAdapterGAM.xcframework.zip",
+            checksum: "f41f6c77b6c9c84e1224c35fb140c232a67218486b99cb17bef46e1e9cb892ff"
         ),
         .binaryTarget(
             name: "BideaseAdapterAppLovin",
-            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.4/BideaseAdapterAppLovin.xcframework.zip",
-            checksum: "b5ba5c930b8125ba44fd2008be401eb12717626493efdb1ec4d39e91f8735730"
+            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.5/BideaseAdapterAppLovin.xcframework.zip",
+            checksum: "09baebc4acd44bc04671bad57e81e167bb90bf8d4b7d8733f85902cc2011bbba"
         ),
         .binaryTarget(
             name: "BideaseMobileTestMode",
-            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.4/BideaseMobileTestMode.xcframework.zip",
-            checksum: "10d36de0c8da00e3c6a8e402c9782abe36edbb9d9ef60a2b705358b236e30a84"
+            url: "https://github.com/bidease/BideaseSDK-iOS/releases/download/3.0.5/BideaseMobileTestMode.xcframework.zip",
+            checksum: "7c174067c58d511b2456aacaa1e53d8cb33c758cede552b096465e54de981e8f"
         ),
 
         // Wrapper targets exist only because a binaryTarget cannot declare dependencies or carry
